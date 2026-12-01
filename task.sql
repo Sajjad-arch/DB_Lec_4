@@ -18,7 +18,7 @@ WHERE budget > 36600;
 
 SELECT MIN(salary) AS Min_Salary, MAX(salary) AS Max_Salary
 FROM Employee
-WHERE salary > 15;
+WHERE salary > 24;
 
 
 # 4. Count the number of employees whose name length is equal to the number of letters in your name.
